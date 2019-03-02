@@ -26,3 +26,39 @@
 | type        | enhancement    | An issue that is adding features rather then fixing bug                                                                                              |
 | type        | epic           | An issue that is a Zenhub Epic                                                                                             |
 | type        | bug            | An issue that is fixing problem within the repository                                                                                               |
+
+***
+## Team Alpha's issue label system
+We used a 3-tier system which identified priority (how much do people want it), criticality (what does it break), and descriptive.
+## Prioritization
+| Name | Definition |
+|------|------------|
+| 1.high | Indicates a higher demand to resolve an issue or request.  |
+| 2.med  | Indicates a routine demand to resolve an issue or request.  |
+| 3.low  | Indicates a marginal or no demand to resolve an issue or request.  |
+
+## Criticality
+| Name | Definition |
+|------|------------|
+| critical | Is likely to cause complete inoperability of the product.  |
+| major  | Is likely to cause partial inoperability of the product.   |
+| minor  | Everything else. Product performs as intended, but may need improvements to presentation or usability. May be percieved to be superficial in nature. Also includes changes to improve developer maintainability such as refactoring code for readability or correcting documentation.  |
+
+
+## Descriptive
+| Name | Definition |
+|------|------------|
+| A.new | Report is unverified and must be investigated or diagnosed before being classified. All issues are labelled new until reviewed and classified. |
+| B.wrong | Issue is determined to describe an unintended or incorrect action. |
+| C.missing | Issue describes an aspect which is required by design, but without implementation. |
+| D.enhancement | Issue describes additional or improved functionality beyond the scope of the current release, not related to an incorrect or otherwise faulty behavior. |
+| E.documentation | Issue is related to updating or otherwise correcting documentation. |
+| F.duplicate | Issue is addressed elsewhere. |
+| G.requirements | Issue was introduced due to a misunderstanding of the requirements. |
+| H.design | Issue was introduced during the design phase; i.e. an incorrect relationship between entities, an entity having an incorrect field, etc. |
+| I.construction | Issue was introduced during the construction phase; i.e. a class not having the member functions specified in the design documents |
+| J.testing | Issue was introduced during the testing phase; i.e. incorrect or incomplete testing measurements, failure to find seeded faults |
+| K.maintenance | Issue effects maintenance efforts; i.e. confusing report submission, failure to collect data required to diagnose a defect, etc. |
+| Y.non-reproducible | Issue cannot be reproduced. |
+| Z.non-issue | Reported issue describes an aspect which performs as designed or intended |
+***
