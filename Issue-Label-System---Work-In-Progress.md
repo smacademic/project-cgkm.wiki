@@ -24,7 +24,6 @@
 | status      | on hold        | Response is not currently in progress                                                         |
 | status      | closed         | No further action is planned   
 | status      | in review      | Status is being reviewed                                                        
-
 | type        | enhancement    | An issue that is adding features rather then fixing bug                                                                                              
 | type        | epic           | An issue that is a Zenhub Epic                                                                                             
 | type        | bug            | An issue that is fixing problem within the repository                                                                                               
