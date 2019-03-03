@@ -23,7 +23,6 @@
 | status      | active         | Response is in progress                                                                       |
 | status      | on hold        | Response is not currently in progress                                                         |
 | status      | closed         | No further action is planned   
-|
 | status      | in review      | Status is being reviewed                                                        
 |
 | type        | enhancement    | An issue that is adding features rather then fixing bug                                                                                              |
