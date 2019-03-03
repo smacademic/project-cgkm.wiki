@@ -18,7 +18,6 @@
 | priority    | low            | In the queue for analysis and resolution                                                      |
 | priority    | medium         | At the end of the queue for analysis and resolution                                           |
 | severity    | blocking       | Testing is inhibited or suspended pending correction or identification of suitable workaround 
-|
 | severity    | major          | Essential operations are affected but can proceeded                                           |
 | severity    | minor          | Nonessential operations are disrupted                                                         |
 | status      | active         | Response is in progress                                                                       |
