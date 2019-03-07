@@ -1,5 +1,7 @@
 The below is a the logical schema with the associated table summaries
 
+## Logical Schema
+
 User ( UID, First Name*, Last Name*, Email Address )
 
 Arc ( UID, AID, Title*, Description, Parent Arc )  
