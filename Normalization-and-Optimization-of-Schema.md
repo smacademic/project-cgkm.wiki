@@ -68,3 +68,17 @@ UID -> Email Address
 **3NF:** There are no transitive dependencies because there are no non-key attributes that depend on something other than a candidate key, so the User table is in third normal form.
 
 **BCNF:** There are no key-attribute dependencies because all key attributes do not depend on anything other than a candidate key. Therefore, the User table is in Boyce-Codd normal form.
+
+# Optimization
+
+## Normalize Lookup Data
+
+Every table contains an ID attribute. Normalization is not needed for any tables.
+
+## De-Normalization
+
+No changes were made during normalization.
+
+## Optimizations for Physical Design
+
+Physical design has not yet been implemented, but this will be considered in future planning.
