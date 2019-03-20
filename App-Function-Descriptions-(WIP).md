@@ -1,4 +1,4 @@
-The following function descriptions are planned functions to be implemented in the app.They are separated into the following three categories:
+The following function descriptions are planned functions to be implemented in the app. They are separated into the following three categories:
 - [General Functions](#general-functions)
 - [Arc Member Functions](#arc-member-functions)
 - [Task Member Functions](#task-member-functions) 
