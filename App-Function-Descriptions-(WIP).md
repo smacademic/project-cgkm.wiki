@@ -37,7 +37,7 @@ These functions are designed to be static functions to be used anywhere in the a
 
 **Return**: Returns the specified arc
 
-**Description**: When given an arc ID the specified Arc will be return. The first part of this function will retrieve the needed data from SQLite. This includes the Arc data and also the Tasks that belong to that Arc. Once the data is retrieved the data will need to be converted to the Arc class and the task data in Task objects that belong to the Arc object. The new Arc object will then be returned.
+**Description**: When given an arc ID the specified Arc will be returned. The first part of this function will retrieve the needed data from SQLite. This includes the Arc data and also the Tasks that belong to that Arc. Once the data is retrieved the data will need to be converted to an Arc class object. The tasks and subarcs that belong to that arc will also have to be made into objects and added to the associated collection within the object. The new Arc object will then be returned.
 
 ## Load Task Function
 **Signature**: `Task loadTask ( taskID )`
