@@ -31,6 +31,7 @@ void main () async {
 
   // await db.deleteTask(1);
   // await db.deleteArc(1);
+  db.close();
 
   runApp(MyApp());
 }
