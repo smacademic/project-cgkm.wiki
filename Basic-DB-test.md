@@ -1,10 +1,10 @@
 The following can be used to perform simple testing of the DB client:
 
 ```
-import 'package:arcplanner/model/arc.dart';
-import 'package:arcplanner/model/task.dart';
-import 'package:arcplanner/model/user.dart';
-import 'package:arcplanner/util/databaseHelper.dart';
+import 'src/model/arc.dart';
+import 'src/model/task.dart';
+import 'src/model/user.dart';
+import 'src/util/databaseHelper.dart';
 
 void main () async {
 
