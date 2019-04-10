@@ -11,7 +11,7 @@ void main () async {
   var db = new DatabaseHelper();
 
   User sally = new User("sally", "seashells", "this@that.com");
-  Arc masterArc1 = new Arc( sally.uid,"Create Node.js Project");
+  Arc masterArc1 = new Arc( sally.uid,"Create Node.js Project", description: "Make a cool Node.JS server");
   Arc masterArc2 = new Arc( sally.uid,"clean house",description: "It must be very clean");
   Arc masterArc3 = new Arc( sally.uid,"Do Hw",description:"Do homework for cs298");
   Arc masterArc4 = new Arc( sally.uid,"Wash Dishes",description:"Do the dishes before mom gets home");
