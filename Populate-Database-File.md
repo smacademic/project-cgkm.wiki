@@ -34,7 +34,9 @@ void main () async {
   Arc subArc11 = new Arc( sally.uid,"Add error logging to code",description:"Add error logging to catch and write errors to the error", parentArc: masterArc1.aid);
   Arc subArc12 = new Arc( sally.uid,"Create database tables",description:"Create physical schema for PostgreSQL database", parentArc: masterArc1.aid);
   
-  Task cleanOffice = new Task(masterArc1.aid, "create base files");
+  Task task1 = new Task(masterArc1.aid, "create base files");
+  Task task2 = new Task(masterArc1.aid, "Download Node.js", description: "Download node.js and ensure npm install works");
+  Task task3 = new Task(masterArc1.aid, "Present introductory website", description: "Present website ideas to coworkers", location: "work", dueDate: "9/18/2019");
   await db.insertUser(sally);
   await db.insertArc(masterArc1);
   await db.insertArc(masterArc2);
@@ -53,7 +55,10 @@ void main () async {
   await db.insertArc(subArc10);
   await db.insertArc(subArc11);
   await db.insertArc(subArc12);
-  await db.insertTask(cleanOffice);
+  await db.insertTask(task1);
+  await db.insertTask(task2);
+  await db.insertTask(task3);
+
   
   
   db.close();
