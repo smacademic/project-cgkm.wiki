@@ -4,7 +4,7 @@ This page describes all non-ui files within the flutter section of the project
  All documentation is generated with 'documentGeneratorFlutter.py' which can
 be found in the docs folder
 
-[databaseHelper.dart](#databaseHelper.dart)
+[databaseHelper.dart](#databaseHelperdart)
 
 
 # main.dart
