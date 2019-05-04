@@ -6,7 +6,7 @@
 - [ ] Task deletion - _Jon_
 - [ ] Upcoming/Past Due item handling - _Matt_ 
 - [ ] Did we fix the issue that day of arcs/tasks would not show up on day of on home screen - _Matt_
-- [ ] Store Date related functionality in map _Kevin_
+- [ ] Store Date related functionality in map - _Kevin_
 
 ## Items we want done
 - [ ] Testing
