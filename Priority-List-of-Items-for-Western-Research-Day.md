@@ -10,6 +10,7 @@
 ## Items we want done
 - Make task parent optional
 - Clean Up code (get rid of unused functions)
+  - Merge GetChildren and getChildArc functions
 - Due date should have an associated time or maybe this is its own attribute that needs to be added
 - Update Arc and Task fields
 - User operations on Arcplanner may be unneeded? Need better user handling
