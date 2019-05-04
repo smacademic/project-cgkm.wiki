@@ -9,6 +9,9 @@
 - Clean Up code (get rid of unused functions)
 - Make task parent optional
 - User operations on Arcplanner may be unneeded? Need better user handling
+- Add more to the document generator
+- Update Arc and Task fields
+- Due date should have an associated time or maybe this is its own attribute that needs to be added
 
 ## Items we need done
 
