@@ -20,3 +20,4 @@
 ## Items we probably won't get to this semester
 - [ ] Node.Js Server sync
 - [ ] Add more to the document generator
+- [ ] Way to view Archived objects
