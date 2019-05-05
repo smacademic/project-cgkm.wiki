@@ -10,7 +10,7 @@
 
 ## Items we want done
 - [ ] Testing
-- [ ] Make task parent optional
+- [ ] Make task parent optional - _Kevin_
 - [ ] Clean Up code (get rid of unused functions) - _Kevin_
   - [ ] Merge GetChildren and getChildArc functions - _Kevin_
 - [ ] Due date should have an associated time or maybe this is its own attribute that needs to be added
