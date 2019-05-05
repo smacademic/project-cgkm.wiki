@@ -11,7 +11,7 @@
 ## Items we want done
 - [ ] Testing
 - [ ] Make task parent optional
-- [ ] Clean Up code (get rid of unused functions)
+- [ ] Clean Up code (get rid of unused functions) - _Kevin_
   - [ ] Merge GetChildren and getChildArc functions
 - [ ] Due date should have an associated time or maybe this is its own attribute that needs to be added
 - [ ] Update Arc and Task fields
